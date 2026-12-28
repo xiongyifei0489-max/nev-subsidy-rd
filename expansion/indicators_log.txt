@@ -1,0 +1,10 @@
+  seg["hit"] = seg.主营构成.str.contains(STRICT, na=False) & ~seg.主营构成.str.contains(NOT, na=False)
+PC1 loadings (nev, grant): [0.707 0.707] explained 0.631
+         count   mean    50%    max
+e_nev    220.0  0.077  0.000  0.982
+e_grant  261.0  0.016  0.010  0.103
+e_comp   261.0  0.000 -0.354  6.482
+e_nev>10%: 29  no segments: 41
+         e_nev  e_grant
+e_nev     1.00     0.28
+e_grant   0.28     1.00
