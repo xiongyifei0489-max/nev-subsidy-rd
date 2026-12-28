@@ -1,0 +1,24 @@
+== Phase-split DiD (base: 2013-2018) ==
+x_strict  2019-20 +0.057 (p=0.115) | 2021-22 +0.044 (p=0.246)
+x_broad   2019-20 +0.040 (p=0.195) | 2021-22 +0.002 (p=0.961)
+hi        2019-20 +0.141 (p=0.185) | 2021-22 +0.042 (p=0.750)
+== By chain position, x_strict ==
+Upstream   firms=148 2019-20 +0.050 (p=0.189) 2021-22 +0.029 (p=0.471)
+Midstream  firms= 77 2019-20 -0.349 (p=0.000) 2021-22 -0.466 (p=0.000)
+Downstream firms= 36 2019-20 +0.342 (p=0.001) 2021-22 +0.308 (p=0.028)
+== Alternative outcome: ln R&D level ==
+2021-22 +0.044 (p=0.246)
+== Drop 2022 / drop top-5 exposure / balanced firms (all 2013-22) ==
+drop 2022: 2021 only +0.055 (p=0.146)
+drop top-5: +0.051 (p=0.318)
+balanced 231 firms: +0.059 (p=0.214)
+== Wild cluster bootstrap & permutation for 2021-22 coefficient (x_strict) ==
+wild bootstrap p = 0.236
+permutation placebo (actual +0.044): p = 0.208
+== Denominator check: which side drives the ratio? (no size control) ==
+ln(R&D/rev)  x_strict  2019-20 +0.025 (p=0.481) | 2021-22 -0.047 (p=0.194)
+ln(R&D/rev)  hi        2019-20 +0.074 (p=0.481) | 2021-22 -0.200 (p=0.096)
+ln R&D       x_strict  2019-20 +0.131 (p=0.001) | 2021-22 +0.258 (p=0.000)
+ln R&D       hi        2019-20 +0.305 (p=0.024) | 2021-22 +0.632 (p=0.001)
+ln revenue   x_strict  2019-20 +0.106 (p=0.000) | 2021-22 +0.305 (p=0.000)
+ln revenue   hi        2019-20 +0.231 (p=0.018) | 2021-22 +0.832 (p=0.000)
