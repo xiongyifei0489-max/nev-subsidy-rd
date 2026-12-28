@@ -1,0 +1,7 @@
+  m = smf.ols(f"lnratio~xnev:post+{CT}", g).fit(cov_type='cluster', cov_kwds={'groups': g.code})
+all        xnev x post -0.032 (0.034) wild-p=0.320 firms=261
+Midstream  xnev x post -0.213 (0.049) wild-p=0.495 firms=77
+Upstream   xnev x post -0.033 (0.038) wild-p=0.378 firms=148
+drop top-5 NEV share: -0.070 (0.045) p=0.117
+Midstream_Component    -0.234 (0.069) p=0.001 firms=62
+Midstream_Vehicle      -0.369 (0.154) p=0.017 firms=15
