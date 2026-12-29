@@ -61,10 +61,16 @@ ind = pd.concat([e_nev, pre.groupby('code').grant.mean().rename('e_grant')], axi
 # manual audit layer: nev_overrides.csv (code,e_nev,reason). Pipeline value is replaced by the audited one.
 if os.path.exists('nev_overrides.csv'):
     ov = pd.read_csv('nev_overrides.csv', dtype={'code': str}).set_index('code'); ind.loc[ov.index, 'e_nev'] = ov.e_nev
+# vehicle makers: NEV sales share from December production/sales bulletins (oem_nev_share.csv), mean over available 2016-2018 years
+if os.path.exists('oem_nev_share.csv'):
+    oem = pd.read_csv('oem_nev_share.csv', dtype={'code': str}); oem = oem[oem.nev_sales.notna() & oem.total_sales.notna()]
+    sh = (oem.nev_sales / oem.total_sales).groupby(oem.code).mean(); ind.loc[sh.index, 'e_nev'] = sh
 ind['has_seg'] = ind.e_nev.notna(); ind['e_grant'] = ind.e_grant.clip(upper=ind.e_grant.quantile(.99))
 Z = ((ind[['e_nev', 'e_grant']].fillna(ind[['e_nev', 'e_grant']].mean())) - ind[['e_nev', 'e_grant']].mean()) / ind[['e_nev', 'e_grant']].std()
 w, v = np.linalg.eigh(np.corrcoef(Z.T)); pc = v[:, -1] * (1 if v[:, -1].sum() > 0 else -1)
 ind['e_comp'] = Z.values @ pc; print('PC1 loadings (nev, grant):', pc.round(3), 'explained', round(w[-1] / w.sum(), 3))
+# vehicle makers wrongly placed by concept boards (BYD, Changan, Great Wall, Seres, BAIC BluePark) are reassigned to Midstream_Vehicle
+codes.loc[[c for c in ['002594', '000625', '601633', '601127', '600733'] if c in codes.index], 'pos'] = 'Midstream_Vehicle'
 ind = codes.join(ind); ind.to_csv('indicators.csv')
 print(ind.describe().round(3).T[['count', 'mean', '50%', 'max']]); print('e_nev>10%:', (ind.e_nev > .1).sum(), ' no segments:', (~ind.has_seg).sum())
 print(ind[['e_nev', 'e_grant']].corr().round(2))

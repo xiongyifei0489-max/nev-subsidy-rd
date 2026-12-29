@@ -11,6 +11,7 @@ ind['e_rd'] = pre
 d = f.merge(ind[['pos', 'e_nev', 'e_grant', 'e_comp', 'e_rd']], left_on='code', right_index=True)
 d = d[d.year.between(2014, 2022) & d.lnrd.notna() & d.l_lnta.notna()].copy(); d['pos'] = d.pos.astype(str)
 d['post'] = (d.year >= 2019).astype(int)
+for c_ in ['l_lnta', 'l_roa', 'l_lev']: d[c_] = (d[c_] - d[c_].mean()) / d[c_].std()
 b = d.drop_duplicates('code').set_index('code')
 X = b[['e_nev', 'e_grant', 'e_rd']].dropna(); Z = (X - X.mean()) / X.std()
 w, v = np.linalg.eigh(np.cov(Z.T.values)); pc = Z.values @ v[:, -1]
@@ -42,7 +43,7 @@ for name, (col, fn) in rules.items():
     # pooled test of high vs low difference with chain x year FE
     s = d[d.g.isin(['low', 'high'])].copy(); s['hi'] = (s.g == 'high').astype(int)
     for y, lab in [('lnrd', 'ln R&D'), ('int', 'ln R&D/rev')]:
-        t = s.dropna(subset=[y]); m = smf.ols(f"{y}~hi:post+{CT}", t).fit(cov_type='cluster', cov_kwds={'groups': t.code})
+        t = s.dropna(subset=[y]); t = t.replace([np.inf, -np.inf], np.nan).dropna(subset=['l_lnta', 'l_roa', 'l_lev']); m = smf.ols(f"{y}~hi:post+{CT}", t).fit(method='qr', cov_type='cluster', cov_kwds={'groups': t.code})
         print(f"  high-vs-low difference in post change, {lab}: {m.params['hi:post']:+.3f} (p={m.pvalues['hi:post']:.3f}); trend check below")
     s['t'] = s.year - 2018
     t = s.dropna(subset=['lnrd']); m = smf.ols(f"lnrd~hi:t:(year<2019)+hi:post+{CT}".replace(':(year<2019)', ''), t).fit()
