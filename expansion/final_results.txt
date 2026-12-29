@@ -1,0 +1,31 @@
+Sample: 253 firms, 2228 obs, 2014-2022; exposure available e_nev: 212
+
+== A. Phase-split DiD (base 2014-2018). Outcomes: ln R&D | ln revenue | ln(R&D/rev) ==
+z_e_nev    n_firms=212 | lnrd: 19-20 +0.015(p=0.76) 21-22 +0.084(p=0.132) | lnrev: 19-20 -0.016(p=0.55) 21-22 +0.125(p=0.000) | int: 19-20 +0.031(p=0.54) 21-22 -0.042(p=0.447)
+hi         n_firms=212 | lnrd: 19-20 +0.045(p=0.70) 21-22 +0.170(p=0.263) | lnrev: 19-20 -0.071(p=0.31) 21-22 +0.327(p=0.002) | int: 19-20 +0.116(p=0.34) 21-22 -0.157(p=0.279)
+z_e_grant  n_firms=253 | lnrd: 19-20 -0.022(p=0.48) 21-22 -0.029(p=0.516) | lnrev: 19-20 -0.007(p=0.77) 21-22 +0.024(p=0.387) | int: 19-20 -0.015(p=0.64) 21-22 -0.052(p=0.251)
+z_e_comp   n_firms=253 | lnrd: 19-20 -0.008(p=0.83) 21-22 +0.023(p=0.623) | lnrev: 19-20 -0.018(p=0.46) 21-22 +0.076(p=0.005) | int: 19-20 +0.010(p=0.78) 21-22 -0.053(p=0.243)
+
+== B. Event study on ln R&D (base 2018), z_e_nev, joint pre-trend test ==
+z_e_nev 2014:-0.18(0.06) 2015:-0.14(0.07) 2016:-0.08(0.22) 2017:-0.05(0.33) 2019:-0.06(0.04) 2020:-0.06(0.08) 2021:+0.01(0.69) 2022:+0.01(0.82) | pre-trend joint p=0.307
+hi 2014:-0.49(0.01) 2015:-0.36(0.03) 2016:-0.19(0.16) 2017:-0.10(0.32) 2019:-0.14(0.10) 2020:-0.18(0.05) 2021:-0.02(0.82) 2022:-0.05(0.74) | pre-trend joint p=0.074
+z_e_grant 2014:+0.02(0.75) 2015:+0.05(0.25) 2016:-0.01(0.76) 2017:+0.01(0.85) 2019:-0.01(0.76) 2020:-0.01(0.80) 2021:-0.02(0.71) 2022:-0.02(0.80) | pre-trend joint p=0.078
+
+== C. Subsamples (z_e_nev, ln R&D): chain position, excluding vehicle makers, top-5 exposure ==
+Upstream               firms=117 19-20 +0.033 (se 0.055, p=0.547) | 21-22 +0.094 (se 0.061, p=0.123)
+Midstream_Component    firms= 61 19-20 -1.984 (se 1.237, p=0.109) | 21-22 -3.587 (se 1.055, p=0.001)
+Downstream             firms= 22 19-20 +0.294 (se 0.136, p=0.030) | 21-22 +0.215 (se 0.258, p=0.403)
+excl. vehicle makers   firms=200 19-20 +0.027 (se 0.053, p=0.616) | 21-22 +0.095 (se 0.058, p=0.100)
+excl. top-5 exposure   firms=207 19-20 +0.051 (se 0.065, p=0.432) | 21-22 +0.121 (se 0.070, p=0.085)
+
+== D. Inference: wild cluster bootstrap and permutation placebo for 2021-22 (z_e_nev, ln R&D) ==
+wild bootstrap p = 0.143
+permutation placebo within chain position (actual +0.084): p = 0.110
+fake policy year 2016 (pre-period only): +0.112 (se 0.048, p=0.019)
+fake policy year 2017 (pre-period only): +0.106 (se 0.053, p=0.045)
+fake policy year 2018 (pre-period only): +0.086 (se 0.060, p=0.153)
+
+== E. Trend-break test: exposure x t (pre-slope) and exposure x max(t-2018,0) (slope change after withdrawal begins) ==
+z_e_nev    pre-slope +0.035 (se 0.024, p=0.133) | change after 2018 -0.029 (se 0.025, p=0.244)
+hi         pre-slope +0.101 (se 0.046, p=0.030) | change after 2018 -0.110 (se 0.054, p=0.044)
+z_e_grant  pre-slope -0.008 (se 0.012, p=0.494) | change after 2018 +0.004 (se 0.023, p=0.845)

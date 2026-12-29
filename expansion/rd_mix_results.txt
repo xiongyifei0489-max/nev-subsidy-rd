@@ -1,0 +1,45 @@
+== Phase-split DiD (base 2015-2018), pre-determined exposure ==
+ln R&D spend                   z_e_nev  n=212 19-20 +0.000(p=1.00) 21-22 +0.070(p=0.172)
+ln R&D spend                   hi       n=212 19-20 -0.008(p=0.94) 21-22 +0.120(p=0.407)
+ln R&D spend                   z_e_comp n=253 19-20 -0.014(p=0.69) 21-22 +0.018(p=0.700)
+ln R&D personnel               z_e_nev  n=212 19-20 +0.006(p=0.88) 21-22 +0.027(p=0.572)
+ln R&D personnel               hi       n=212 19-20 -0.031(p=0.75) 21-22 -0.003(p=0.985)
+ln R&D personnel               z_e_comp n=253 19-20 -0.006(p=0.87) 21-22 -0.012(p=0.818)
+ln total employees             z_e_nev  n=212 19-20 +0.008(p=0.80) 21-22 +0.064(p=0.055)
+ln total employees             hi       n=212 19-20 -0.050(p=0.54) 21-22 +0.111(p=0.237)
+ln total employees             z_e_comp n=253 19-20 -0.008(p=0.73) 21-22 +0.044(p=0.088)
+R&D staff share                z_e_nev  n=212 19-20 +0.005(p=0.21) 21-22 -0.000(p=0.943)
+R&D staff share                hi       n=212 19-20 +0.012(p=0.29) 21-22 -0.004(p=0.790)
+R&D staff share                z_e_comp n=253 19-20 +0.005(p=0.12) 21-22 -0.003(p=0.524)
+ln R&D spend per R&D employee  z_e_nev  n=212 19-20 +0.005(p=0.93) 21-22 +0.056(p=0.379)
+ln R&D spend per R&D employee  hi       n=212 19-20 +0.036(p=0.76) 21-22 +0.139(p=0.331)
+ln R&D spend per R&D employee  z_e_comp n=253 19-20 -0.005(p=0.90) 21-22 +0.031(p=0.429)
+
+== Capitalisation rate (available 2017-2022 only: 2 pre years) ==
+cap rate z_e_nev  n=212 19-20 +0.008(p=0.31) 21-22 +0.004(p=0.730)
+cap rate hi       n=212 19-20 +0.016(p=0.59) 21-22 +0.005(p=0.894)
+mean capitalisation rate by year, high (>10%) vs others:
+hi      0.0    1.0
+year              
+2017  0.160  0.082
+2018  0.124  0.117
+2019  0.114  0.079
+2020  0.086  0.070
+2021  0.091  0.066
+2022  0.094  0.031
+
+mean R&D staff share and ln R&D personnel by year, high vs others:
+     rdshare        lnstaff_rd       
+hi       0.0    1.0        0.0    1.0
+year                                 
+2015   0.139  0.136      5.768  5.438
+2016   0.134  0.154      5.827  5.800
+2017   0.140  0.171      5.943  6.066
+2018   0.148  0.193      5.995  6.310
+2019   0.155  0.195      6.093  6.322
+2020   0.154  0.193      6.114  6.330
+2021   0.151  0.181      6.112  6.417
+2022   0.150  0.167      6.203  6.593
+
+== Event study on ln R&D personnel (base 2018), z_e_nev ==
+2015:-0.09(0.20) 2016:-0.04(0.34) 2017:-0.02(0.44) 2019:-0.03(0.24) 2020:-0.02(0.51) 2021:+0.00(0.92) 2022:-0.01(0.78)

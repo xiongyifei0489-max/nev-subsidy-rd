@@ -1,0 +1,51 @@
+Sample with e_nev: 211 firms, 1663 obs (2015-2022 with lagged controls). Full candidate sample: 252 firms, 1989 obs
+
+== 1. Baseline: Exposure(=10 x e_nev) x Post2019, firm FE + year FE, cluster by firm. Coefficient = per +10pp NEV share ==
+ln_rd   firm+year FE         no ctrl: +0.082*** (0.019) p=0.000 | basic: +0.020 (0.018) p=0.289 | full: +0.021 (0.018) p=0.259
+ln_rd   firm+pos x year FE   no ctrl: n/a (rank-deficient dummies) | basic: +0.018 (0.019) p=0.360 | full: +0.019 (0.019) p=0.315
+ln_rev  firm+year FE         no ctrl: +0.080*** (0.016) p=0.000 | basic: +0.018 (0.012) p=0.150 | full: +0.019* (0.011) p=0.094
+ln_rev  firm+pos x year FE   no ctrl: n/a (rank-deficient dummies) | basic: +0.024* (0.013) p=0.056 | full: +0.026** (0.012) p=0.033
+int_    firm+year FE         no ctrl: +0.109 (0.097) p=0.259 | basic: +0.076 (0.099) p=0.442 | full: +0.075 (0.097) p=0.440
+int_    firm+pos x year FE   no ctrl: n/a (rank-deficient dummies) | basic: +0.069 (0.098) p=0.479 | full: +0.071 (0.096) p=0.460
+
+== 2. Event study (ln R&D, base 2018, firm+year FE, full controls); coefficient per +10pp ==
+all with e_nev               2015:-0.055(0.06) 2016:-0.032(0.21) 2017:-0.010(0.56) 2019:-0.014(0.12) 2020:-0.016(0.11) 2021:+0.018(0.12) 2022:+0.019(0.24) | pre-trend joint p=0.046
+excl. unrelated-flag firms   2015:-0.039(0.20) 2016:-0.021(0.41) 2017:-0.005(0.77) 2019:-0.011(0.23) 2020:-0.010(0.32) 2021:+0.029(0.02) 2022:+0.023(0.14) | pre-trend joint p=0.220
+
+== 3. Alternative exposures (ln R&D, firm+year FE, full controls); z-scored => per 1 SD ==
+e_nev (z), 212               +0.050 (0.044) p=0.259
+e_grant (z), 253             -0.023 (0.032) p=0.472
+e_grant (z), 212             -0.016 (0.036) p=0.666
+e_comp original (z), 253     +0.010 (0.036) p=0.785
+e_comp_complete (z), 212     +0.017 (0.040) p=0.679
+joint e_nev + e_grant (212)   e_nev +0.063 (0.047) p=0.185 | e_grant -0.034 (0.039) p=0.380
+e_NEVGrant: NOT constructed (grant detail only in annual-report note PDFs; not batch-retrievable). PCA-3 therefore not run.
+
+== 4. Robustness for Exposure x post (ln R&D, firm+year FE, full controls) ==
+baseline (post>=2019)                  firms=211 +0.021 (0.018) p=0.259
+post>=2020                             firms=211 +0.025* (0.015) p=0.098
+drop 2019, post>=2020                  firms=211 +0.027 (0.019) p=0.158
+exclude sales-volume (vehicle) firms   firms=206 +0.022 (0.019) p=0.267
+exclude all vehicle makers             firms=199 +0.022 (0.019) p=0.247
+exclude unrelated-flag firms           firms=152 +0.020 (0.019) p=0.283
+exclude top-5 exposure                 firms=206 +0.031 (0.024) p=0.205
+balanced panel (all 9 yrs of ln R&D)   firms=198 +0.027 (0.021) p=0.198
+
+-- group dummies vs zero-exposure (ln R&D) --
+all              high>10% vs zero: +0.070 (0.118) p=0.555 | low vs zero: -0.142* (0.073) p=0.054
+excl. unrelated  high>10% vs zero: +0.079 (0.119) p=0.509 | low vs zero: -0.136 (0.085) p=0.112
+
+== 5. Heterogeneity by chain position (pos_clean) ==
+-- pos_clean x post on ALL candidate firms (ref = Component; ln R&D, firm+year FE) --
+  C(pc)[Battery +0.243*** (0.064) p=0.000
+  C(pc)[Material +0.361*** (0.118) p=0.002
+  C(pc)[Vehicle +0.150 (0.131) p=0.253
+  C(pc)[Charging +0.055 (0.064) p=0.392
+-- exposure distribution inside chain positions (firms with e_nev): high-exposure counts above; Exposure x post run only where >=8 high/low firms --
+  Battery    firms= 77 high=19 +0.014 (0.024) p=0.568
+  Material   firms= 33 high=4 +0.007 (0.025) p=0.788
+  Charging   firms= 21 high=4 +0.078 (0.079) p=0.325
+  Component  firms= 68 high=1 -> too few high-exposure firms, not estimated
+  Vehicle    firms= 12 high=2 -> too few high-exposure firms, not estimated
+-- Exposure x post x Battery (triple) --
+  base  +0.013 (0.019) p=0.493 | extra for battery +0.009 (0.026) p=0.735

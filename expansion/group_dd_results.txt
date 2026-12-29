@@ -1,0 +1,42 @@
+Stratified DID: coefficient on Post(>=2019) within each group (firm FE, controls; no year FE so it is a raw within-group pre/post change)
+
+A e_nev: 0 / (0,10%] / >10% (natural breaks)
+  ln R&D      low(n=164) +0.292(p=0.00) | mid(n=18) +0.080(p=0.24) | high(n=30) +0.188(p=0.22)
+  ln revenue  low(n=164) +0.061(p=0.05) | mid(n=18) +0.037(p=0.66) | high(n=30) +0.088(p=0.30)
+  ln R&D/rev  low(n=164) +0.231(p=0.00) | mid(n=18) +0.043(p=0.66) | high(n=30) +0.101(p=0.44)
+  high-vs-low difference in post change, ln R&D: +0.080 (p=0.556); trend check below
+  high-vs-low difference in post change, ln R&D/rev: -0.063 (p=0.641); trend check below
+  pre-period differential trend (hi x t, 2014-18): +0.128 (p=0.004)
+
+B e_comp (no-R&D PCA) terciles
+  ln R&D      low(n=85) +0.303(p=0.00) | mid(n=84) +0.307(p=0.00) | high(n=84) +0.201(p=0.00)
+  ln revenue  low(n=85) +0.007(p=0.82) | mid(n=84) +0.087(p=0.05) | high(n=84) +0.055(p=0.22)
+  ln R&D/rev  low(n=85) +0.296(p=0.00) | mid(n=84) +0.220(p=0.00) | high(n=84) +0.146(p=0.02)
+  high-vs-low difference in post change, ln R&D: -0.089 (p=0.383); trend check below
+  high-vs-low difference in post change, ln R&D/rev: -0.139 (p=0.142); trend check below
+  pre-period differential trend (hi x t, 2014-18): +0.007 (p=0.861)
+
+C e_grant terciles
+  ln R&D      low(n=85) +0.316(p=0.00) | mid(n=84) +0.246(p=0.00) | high(n=84) +0.240(p=0.00)
+  ln revenue  low(n=85) +0.025(p=0.45) | mid(n=84) +0.004(p=0.92) | high(n=84) +0.112(p=0.01)
+  ln R&D/rev  low(n=85) +0.291(p=0.00) | mid(n=84) +0.242(p=0.00) | high(n=84) +0.128(p=0.04)
+  high-vs-low difference in post change, ln R&D: -0.071 (p=0.464); trend check below
+  high-vs-low difference in post change, ln R&D/rev: -0.121 (p=0.188); trend check below
+  pre-period differential trend (hi x t, 2014-18): -0.027 (p=0.485)
+
+D PCA incl. R&D intensity terciles (contaminated)
+  ln R&D      low(n=71) +0.412(p=0.00) | mid(n=70) +0.191(p=0.00) | high(n=71) +0.144(p=0.02)
+  ln revenue  low(n=71) +0.048(p=0.40) | mid(n=70) +0.069(p=0.06) | high(n=71) +0.071(p=0.10)
+  ln R&D/rev  low(n=71) +0.364(p=0.00) | mid(n=70) +0.123(p=0.02) | high(n=71) +0.073(p=0.21)
+  high-vs-low difference in post change, ln R&D: -0.149 (p=0.179); trend check below
+  high-vs-low difference in post change, ln R&D/rev: -0.263 (p=0.007); trend check below
+  pre-period differential trend (hi x t, 2014-18): +0.062 (p=0.100)
+
+Group composition (rule A):
+g                    high  low  mid
+pos                                
+Downstream_Charging     4   17    1
+Midstream_Component     0   60    1
+Midstream_Vehicle       2    7    3
+Upstream_Battery       22   54   13
+Upstream_Material       2   26    0

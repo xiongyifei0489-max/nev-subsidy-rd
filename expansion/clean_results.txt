@@ -1,0 +1,69 @@
+PCA-1 (212 complete): {'corr': 0.30214324008486565, 'eig': [1.302, 0.698], 'explained': 0.6510716200424328, 'loadings': [0.707, 0.707], 'n': 212}
+PCA-2 (253 mean-imputed): {'corr': 0.28267514868176086, 'eig': [1.283, 0.717], 'explained': 0.6413375743408805, 'loadings': [0.707, 0.707], 'n': 253}
+corr(e_comp_complete, e_comp_imputed) on 212: 1.0
+corr(e_comp_imputed, original e_comp): 0.999
+
+== by pos_original ==
+               firms  nev_missing   zero   low  high  mean_e_nev  median_e_nev  mean_e_grant
+pos_original                                                                               
+Battery       111.0         22.0   54.0  13.0  22.0       0.166           0.0         0.015
+Charging       36.0         14.0   17.0   1.0   4.0       0.034           0.0         0.021
+Component      61.0          0.0   60.0   1.0   0.0       0.000           0.0         0.013
+Material       33.0          5.0   26.0   0.0   2.0       0.049           0.0         0.013
+Vehicle        12.0          0.0    7.0   3.0   2.0       0.131           0.0         0.016
+Total         253.0         41.0  164.0  18.0  30.0       0.087           0.0         0.015 
+
+== by pos_clean ==
+            firms  nev_missing   zero   low  high  mean_e_nev  median_e_nev  mean_e_grant
+pos_clean                                                                               
+Battery     97.0         20.0   47.0  11.0  19.0       0.185           0.0         0.016
+Charging    35.0         14.0   16.0   1.0   4.0       0.035           0.0         0.021
+Component   68.0          0.0   66.0   1.0   1.0       0.003           0.0         0.013
+Material    40.0          7.0   27.0   2.0   4.0       0.053           0.0         0.013
+Other        1.0          0.0    1.0   0.0   0.0       0.000           0.0         0.001
+Vehicle     12.0          0.0    7.0   3.0   2.0       0.131           0.0         0.017
+Total      253.0         41.0  164.0  18.0  30.0       0.087           0.0         0.015 
+
+== by pos_clean, excluding unrelated_flag firms ==
+            firms  nev_missing   zero   low  high  mean_e_nev  median_e_nev  mean_e_grant
+pos_clean                                                                               
+Battery     67.0         19.0   22.0   7.0  19.0       0.294         0.020         0.018
+Charging    27.0         10.0   12.0   1.0   4.0       0.044         0.000         0.022
+Component   65.0          0.0   63.0   1.0   1.0       0.003         0.000         0.012
+Material    17.0          7.0    4.0   2.0   4.0       0.174         0.047         0.012
+Other        1.0          0.0    1.0   0.0   0.0       0.000         0.000         0.001
+Vehicle     12.0          0.0    7.0   3.0   2.0       0.131         0.000         0.017
+Total      189.0         36.0  109.0  14.0  30.0       0.120         0.000         0.016
+
+basis counts:
+ nev_basis
+revenue            205
+missing             41
+sales_volume         5
+manual_override      2 
+unrelated flagged: 64  relabelled: 24
+
+describe:
+                  count   mean    std    min    25%    50%    75%     max
+e_nev            212.0  0.087  0.239  0.000  0.000  0.000  0.000   1.000
+Exposure         212.0  0.872  2.389  0.000  0.000  0.000  0.000  10.000
+e_grant          253.0  0.015  0.016  0.000  0.006  0.010  0.018   0.090
+e_comp           253.0  0.000  1.085 -0.939 -0.632 -0.365  0.114   6.057
+e_comp_complete  212.0 -0.000  1.141 -0.940 -0.672 -0.413  0.104   5.966
+
+corr(e_nev, e_grant) on 212: 0.302  Spearman: 0.277
+top-5 e_nev share of sum: 0.264
+
+PANEL CHECK:
+  obs  firms     years  ln_rd_missing  ln_rev_missing  lagctrl_missing
+2277    253 2014-2022             45              10              263
+year
+2014    235
+2015    240
+2016    244
+2017    249
+2018    253
+2019    252
+2020    253
+2021    253
+2022    253

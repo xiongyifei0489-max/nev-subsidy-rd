@@ -1,0 +1,15 @@
+firms with strict>0: 42  >10%: 29  >30%: 22 | broad>0: 60  >30%: 34
+years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)] {2017: 261, 2018: 261, 2019: 261, 2020: 261, 2021: 261, 2022: 261}
+[strict] all        cont -0.054 (0.030) p=0.069 | dummy(>10%) -0.199 (0.086) p=0.021  treated firms=29
+[strict] Midstream  cont -0.272 (0.062) p=0.000 | dummy(>10%) -0.377 (0.086) p=0.000  treated firms=1
+[strict] Upstream   cont -0.069 (0.034) p=0.042 | dummy(>10%) -0.266 (0.112) p=0.018  treated firms=25
+[strict] Downstream cont -0.042 (0.089) p=0.634 | dummy(>10%) -0.031 (0.074) p=0.674  treated firms=3
+[broad] all        cont -0.063 (0.030) p=0.035 | dummy(>10%) -0.204 (0.078) p=0.009  treated firms=42
+[broad] Midstream  cont -0.469 (0.168) p=0.005 | dummy(>10%) -0.448 (0.089) p=0.000  treated firms=2
+[broad] Upstream   cont -0.099 (0.035) p=0.005 | dummy(>10%) -0.302 (0.104) p=0.004  treated firms=35
+[broad] Downstream cont +0.093 (0.049) p=0.059 | dummy(>10%) +0.044 (0.076) p=0.562  treated firms=5
+placebo fake post>=2018: -0.069 (0.030) p=0.020
+placebo fake post>=2020: -0.059 (0.027) p=0.028
+placebo fake post>=2021: -0.064 (0.024) p=0.006
+permutation placebo: actual -0.054; perm mean +0.000 sd 0.035; two-sided p=0.110
+within-chain permutation: two-sided p=0.194
