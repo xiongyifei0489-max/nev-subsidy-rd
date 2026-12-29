@@ -1,0 +1,254 @@
+﻿code,name,pos_original,pos_clean,main_business,classification_basis,classification_note,unrelated_flag
+000800,一汽解放,Vehicle,Vehicle,整车 / 备品,2016-18主营构成(segments_2016_2018.csv),,0
+002454,松芝股份,Vehicle,Component,乘用车空调 / 大中型客车空调,2016-18主营构成(segments_2016_2018.csv),"汽车空调及热管理零部件,原标整车",0
+000338,潍柴动力,Vehicle,Component,叉车生产、仓库技术及供应链解决方案服务 / 整车及关键零部件,2016-18主营构成(segments_2016_2018.csv),"发动机/动力总成为主(多元化,含叉车),原标整车",0
+600418,江淮汽车,Vehicle,Vehicle,乘用车 / 商用车(载货汽车、多功能商用车),2016-18主营构成(segments_2016_2018.csv),,0
+600375,汉马科技,Vehicle,Vehicle,整车及底盘 / 专用车,2016-18主营构成(segments_2016_2018.csv),,0
+600335,国机汽车,Vehicle,Other,汽车贸易(整车销售) / 汽车服务,2016-18主营构成(segments_2016_2018.csv),"汽车贸易与服务,非制造;原标整车",0
+601238,广汽集团,Vehicle,Vehicle,乘用车 / 汽车相关贸易,2016-18主营构成(segments_2016_2018.csv),,0
+601127,赛力斯,Vehicle,Vehicle,汽车 / 汽车动力总成,2016-18主营构成(segments_2016_2018.csv),,0
+300450,先导智能,Battery,Battery,锂电池设备 / 光伏设备,2016-18主营构成(segments_2016_2018.csv),"锂电设备(电池链设备),按电池链归类",0
+300457,赢合科技,Battery,Battery,涂布机 / 卷绕机,2016-18主营构成(segments_2016_2018.csv),电池设备,0
+300568,星源材质,Battery,Battery,锂离子电池隔膜 / 锂离子电池隔膜新能源材料,2016-18主营构成(segments_2016_2018.csv),,0
+600633,浙数文化,Battery,Battery,数字文化业务 / 大数据业务,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 数字文化/大数据,1
+600733,北汽蓝谷,Vehicle,Vehicle,整车,2016-18主营构成(segments_2016_2018.csv),,0
+600884,杉杉股份,Battery,Battery,正极材料 / 负极材料,2016-18主营构成(segments_2016_2018.csv),,0
+688567,孚能科技,Battery,Battery,动力电池系统 / 材料,2016-18主营构成(segments_2016_2018.csv),,0
+601633,长城汽车,Vehicle,Vehicle,销售汽车 / 销售零配件,2016-18主营构成(segments_2016_2018.csv),,0
+688005,容百科技,Battery,Battery,三元正极材料 / 前驱体,2016-18主营构成(segments_2016_2018.csv),,0
+002056,横店东磁,Battery,Battery,磁性材料 / 光伏产品,2016-18主营构成(segments_2016_2018.csv),,0
+002074,国轩高科,Battery,Battery,电池组 / 动力锂电池组,2016-18主营构成(segments_2016_2018.csv),,0
+300438,鹏辉能源,Battery,Battery,二次锂离子电池 / 镍氢电池,2016-18主营构成(segments_2016_2018.csv),,0
+002340,格林美,Battery,Material,,"无分部数据,沿用原分类","电池材料/回收,原标电池",0
+300444,双杰电气,Battery,Battery,,"无分部数据,沿用原分类",,0
+300082,奥克股份,Battery,Battery,聚醚单体 / 聚乙二醇,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 聚醚单体,1
+300432,富临精工,Battery,Component,可变气门系统 / 锂电池正极材料,2016-18主营构成(segments_2016_2018.csv),"可变气门系统为主(含锂电正极,e_nev=.17),原标电池",0
+300340,科恒股份,Battery,Battery,锂离子电池正极材料 / 锂离子电池自动化生产设备,2016-18主营构成(segments_2016_2018.csv),,0
+002709,天赐材料,Battery,Battery,锂离子电池材料 / 日化材料及特种化学品,2016-18主营构成(segments_2016_2018.csv),,0
+002723,小崧股份,Battery,Battery,可充电备用照明灯具 / 可充电交直流两用风扇,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 照明灯具/风扇,1
+002733,雄韬股份,Battery,Battery,,"无分部数据,沿用原分类",,0
+300014,亿纬锂能,Battery,Battery,锂离子电池 / 锂原电池,2016-18主营构成(segments_2016_2018.csv),,0
+300035,中科电气,Battery,Battery,锂电材料 / 连铸EMS,2016-18主营构成(segments_2016_2018.csv),,0
+300037,新宙邦,Battery,Battery,锂离子电池化学品 / 电容器化学品,2016-18主营构成(segments_2016_2018.csv),,0
+300073,当升科技,Battery,Battery,智能装备 / 智能装备业务,2016-18主营构成(segments_2016_2018.csv),,0
+300080,易成新能,Battery,Battery,电池片 / 晶硅片切割刃料,2016-18主营构成(segments_2016_2018.csv),,0
+002466,天齐锂业,Battery,Material,锂化合物及衍生品 / 锂矿,2016-18主营构成(segments_2016_2018.csv),"锂化合物/锂矿,原标电池",0
+300153,科泰电源,Battery,Battery,,"无分部数据,沿用原分类",,0
+300207,欣旺达,Battery,Battery,手机数码类 / 智能硬件类,2016-18主营构成(segments_2016_2018.csv),,0
+300317,珈伟新能,Battery,Battery,光伏电站建设及运维 / LED草坪灯,2016-18主营构成(segments_2016_2018.csv),,0
+002460,赣锋锂业,Battery,Material,深加工锂化合物系列 / 锂系列产品,2016-18主营构成(segments_2016_2018.csv),"锂化合物,原标电池",0
+688819,天能股份,Battery,Battery,铅酸电池 / 其中:再生资源业务,2016-18主营构成(segments_2016_2018.csv),,0
+000066,中国长城,Battery,Battery,,"无分部数据,沿用原分类",,0
+002130,沃尔核材,Battery,Battery,电线电缆产品 / 电子产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 电线电缆,1
+002455,百川股份,Battery,Battery,醋酸酯类 / 偏苯三酸酐及酯类,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 酯类化工,1
+002480,新筑股份,Battery,Battery,轨道交通业务 / 桥梁功能部件,2016-18主营构成(segments_2016_2018.csv),,0
+002580,圣阳股份,Battery,Battery,新能源及应急储能用电池 / 备用电池,2016-18主营构成(segments_2016_2018.csv),,0
+300428,立中集团,Battery,Component,中间合金 / 亮面车轮,2016-18主营构成(segments_2016_2018.csv),"铝合金中间合金/轮毂,原标电池",0
+300750,宁德时代,Battery,Battery,动力电池系统 / 锂电池材料,2016-18主营构成(segments_2016_2018.csv),,0
+300890,翔丰华,Battery,Battery,人造石墨 / 天然石墨,2016-18主营构成(segments_2016_2018.csv),,0
+600071,凤凰光学,Battery,Battery,光学加工 / 电芯生产,2016-18主营构成(segments_2016_2018.csv),,0
+603823,百合花,Battery,Battery,颜料 / 中间体,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 颜料,1
+600348,华阳股份,Battery,Battery,,"无分部数据,沿用原分类",,0
+002882,金龙羽,Battery,Battery,特种电缆 / 普通电线,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 电线电缆,1
+002632,道明光学,Battery,Battery,反光膜 / 反光布,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 反光膜,1
+600328,中盐化工,Battery,Battery,盐化工 / 盐,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 冰柜/厨具,1
+300473,德尔股份,Battery,Component,隔音降噪产品 / 液压转向泵,2016-18主营构成(segments_2016_2018.csv),"汽车NVH件/转向泵,原标电池",0
+300648,星云股份,Battery,Battery,锂电池组充放电检测系统 / 锂电池组自动化组装设备,2016-18主营构成(segments_2016_2018.csv),电池检测/组装设备,0
+600216,浙江医药,Battery,Battery,,"无分部数据,沿用原分类",; 与新能源链关联不明显: 医药,1
+600067,冠城新材,Battery,Battery,,"无分部数据,沿用原分类",,0
+002631,德尔未来,Battery,Battery,,"无分部数据,沿用原分类",,0
+000733,振华科技,Battery,Battery,专业整机与核心零部件 / 高新电子,2016-18主营构成(segments_2016_2018.csv),,0
+600499,科达制造,Battery,Battery,建材机械板块 / 清洁环保设备,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 建材机械,1
+600522,中天科技,Battery,Battery,商品贸易 / 光通信及网络,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 商品贸易/光通信,1
+600549,厦门钨业,Battery,Material,钨钼等有色金属产品 / 电池材料产品,2016-18主营构成(segments_2016_2018.csv),"钨钼+电池材料,原标电池",0
+600580,卧龙电驱,Battery,Component,低压电机及驱动 / 高压电机及驱动,2016-18主营构成(segments_2016_2018.csv),"电机及驱动,原标电池",0
+600854,春兰股份,Battery,Battery,空调 / 空调器,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 空调,1
+600869,远东股份,Battery,Battery,,"无分部数据,沿用原分类",,0
+600872,中炬高新,Battery,Battery,调味品 / 房地产及服务,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 调味品/地产,1
+601012,隆基绿能,Battery,Battery,太阳能组件 / 硅片,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 光伏,1
+601168,西部矿业,Battery,Battery,铜类产品 / 锌类产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 铜/锌矿,1
+601311,骆驼股份,Battery,Battery,铅酸电池 / 再生铅,2016-18主营构成(segments_2016_2018.csv),,0
+603026,石大胜华,Battery,Battery,碳酸二甲酯系列 / 甲基叔丁基醚,2016-18主营构成(segments_2016_2018.csv),,0
+603077,和邦生物,Battery,Battery,,"无分部数据,沿用原分类",,0
+000009,中国宝安,Battery,Battery,高新技术产业 / 生物医药产业,2016-18主营构成(segments_2016_2018.csv),,0
+000049,德赛电池,Battery,Battery,电池及配件销售,2016-18主营构成(segments_2016_2018.csv),,0
+000559,万向钱潮,Battery,Component,汽车零部件 / 钢材、铁合金等,2016-18主营构成(segments_2016_2018.csv),"汽车零部件,原标电池",0
+600482,中国动力,Battery,Battery,化学动力 / 柴油动力,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 柴油动力(船用),1
+600478,科力远,Battery,Battery,贸易 / 动力电池及极片,2016-18主营构成(segments_2016_2018.csv),,0
+600470,六国化工,Battery,Battery,复合肥 / 磷酸二铵,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 复合肥,1
+600210,紫江企业,Battery,Battery,,"无分部数据,沿用原分类",,0
+600076,康欣新材,Battery,Battery,集装箱底板 / 环保板,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 集装箱底板,1
+600096,云天化,Battery,Battery,,"无分部数据,沿用原分类",,0
+600110,诺德股份,Battery,Material,铜箔产品 / 电线电缆及附件,2016-18主营构成(segments_2016_2018.csv),"铜箔,原标电池",0
+600111,北方稀土,Battery,Material,稀土原料产品 / 平衡项目,2016-18主营构成(segments_2016_2018.csv),"稀土材料,原标电池",0
+600135,乐凯胶片,Battery,Battery,彩色相纸 / 太阳能电池背板,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 相纸/光伏背板,1
+600192,长城电工,Battery,Battery,接触器、断路器等电器元件 / 中高压开关柜,2016-18主营构成(segments_2016_2018.csv),,0
+600405,动力源,Battery,Battery,直流电源 / 交流电源等,2016-18主营构成(segments_2016_2018.csv),,0
+600232,金鹰股份,Battery,Battery,,"无分部数据,沿用原分类",,0
+600241,时代万恒,Battery,Battery,贸易 / 贸易产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 贸易,1
+600255,鑫科材料,Battery,Battery,铜基合金材料 / 影视剧,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 铜材/影视,1
+600273,嘉化能源,Battery,Battery,,"无分部数据,沿用原分类",,0
+002617,露笑科技,Battery,Battery,漆包线 / 光伏电站EPC,2016-18主营构成(segments_2016_2018.csv),,0
+600336,澳柯玛,Battery,Battery,冰柜、冰箱 / 厨洁具,2016-18主营构成(segments_2016_2018.csv),,0
+600367,红星发展,Battery,Battery,无机盐产品 / 锰盐产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 无机盐,1
+000636,风华高科,Battery,Battery,电子元器件及电子材料 / 电子元器件,2016-18主营构成(segments_2016_2018.csv),,0
+002091,江苏国泰,Battery,Battery,纺织服装、玩具等出口贸易 / 纺织服装、玩具等进口及国内贸易,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 纺织品贸易,1
+002491,通鼎互联,Battery,Battery,光纤光缆 / 通信电缆,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 光纤光缆,1
+002190,成飞集成,Battery,Battery,锂电池、电源系统及配套产品 / 汽车零部件,2016-18主营构成(segments_2016_2018.csv),,0
+002192,融捷股份,Battery,Material,锂精矿销售 / 锂盐产品销售,2016-18主营构成(segments_2016_2018.csv),"锂精矿/锂盐,原标电池",0
+002206,海 利 得,Battery,Battery,,"无分部数据,沿用原分类",,0
+002594,比亚迪,Vehicle,Vehicle,汽车及相关产品 / 手机部件及组装等,2016-18主营构成(segments_2016_2018.csv),,0
+002263,大东南,Battery,Battery,BOPET膜 / 光学膜,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: BOPET膜,1
+002171,楚江新材,Battery,Battery,高精度铜合金板带 / 铜导体材料,2016-18主营构成(segments_2016_2018.csv),,0
+002389,航天彩虹,Battery,Battery,无人机及相关产品 / 背材膜及绝缘材料,2016-18主营构成(segments_2016_2018.csv),,0
+002407,多氟多,Battery,Material,氟化盐 / 锂电池及核心材料,2016-18主营构成(segments_2016_2018.csv),"氟化盐/电池材料,原标电池",0
+002426,胜利精密,Battery,Battery,智能终端渠道分销与服务 / 移动终端,2016-18主营构成(segments_2016_2018.csv),,0
+002427,尤夫股份,Battery,Battery,涤纶工业丝 / 动力锂电池,2016-18主营构成(segments_2016_2018.csv),,0
+002176,江特电机,Battery,Battery,,"无分部数据,沿用原分类",,0
+002497,雅化集团,Battery,Material,,"无分部数据,沿用原分类","锂盐,原标电池",0
+002165,红 宝 丽,Battery,Battery,硬泡聚醚 / 异丙醇胺,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 硬泡聚醚,1
+000839,国安股份,Battery,Battery,,"无分部数据,沿用原分类",,0
+000913,钱江摩托,Battery,Battery,两轮摩托车 / 两轮摩托,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 两轮摩托,1
+000962,东方钽业,Battery,Battery,钽铌及其合金制品 / 钛及钛合金制品,2016-18主营构成(segments_2016_2018.csv),,0
+000969,安泰科技,Battery,Battery,特种粉末冶金材料及制品 / 先进功能材料及器件,2016-18主营构成(segments_2016_2018.csv),,0
+000973,佛塑科技,Battery,Battery,,"无分部数据,沿用原分类",,0
+002012,凯恩股份,Battery,Battery,工业配套用纸 / 特种食品包装用纸,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 工业用纸,1
+002045,国光电器,Battery,Battery,音箱及扬声器 / 电池,2016-18主营构成(segments_2016_2018.csv),,0
+002139,拓邦股份,Battery,Battery,智能控制器类 / 锂电池类,2016-18主营构成(segments_2016_2018.csv),,0
+002057,中钢天源,Battery,Battery,工业原料 / 金属制品,2016-18主营构成(segments_2016_2018.csv),,0
+002077,大港股份,Battery,Battery,房地产 / 商贸物流及服务业,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 房地产/物流,1
+002108,沧州明珠,Battery,Battery,,"无分部数据,沿用原分类",,0
+002121,科陆电子,Battery,Battery,智能电网 / 智能用电,2016-18主营构成(segments_2016_2018.csv),,0
+002085,万丰奥威,Battery,Component,汽车铝合金轮毂 / 镁合金压铸产品,2016-18主营构成(segments_2016_2018.csv),"汽车铝轮毂/镁合金件,原标电池",0
+002080,中材科技,Battery,Battery,,"无分部数据,沿用原分类",,0
+601799,星宇股份,Component,Component,车灯 / 柔性扁平电缆,2016-18主营构成(segments_2016_2018.csv),,0
+603006,联明股份,Component,Component,车身零部件 / 物流服务,2016-18主营构成(segments_2016_2018.csv),,0
+600081,东风科技,Component,Component,汽车制动系、供油系、压铸件、内饰件 / 轿车、卡车及汽配销售,2016-18主营构成(segments_2016_2018.csv),,0
+603009,北特科技,Component,Component,转向类(齿条及相关部件) / 减震类(活塞杆及相关部件),2016-18主营构成(segments_2016_2018.csv),,0
+600148,长春一东,Component,Component,离合器产品 / 翻转机构产品,2016-18主营构成(segments_2016_2018.csv),,0
+603158,腾龙股份,Component,Component,汽车空调管路和热交换系统管路及附件 / 汽车热交换系统管路及附件,2016-18主营构成(segments_2016_2018.csv),,0
+603166,福达股份,Component,Component,曲轴 / 离合器,2016-18主营构成(segments_2016_2018.csv),,0
+603306,华懋科技,Component,Component,被动安全系统部件,2016-18主营构成(segments_2016_2018.csv),,0
+603788,宁波高发,Component,Component,变速操纵器及软轴 / 汽车拉索,2016-18主营构成(segments_2016_2018.csv),,0
+603997,继峰股份,Component,Component,头枕 / 座椅扶手,2016-18主营构成(segments_2016_2018.csv),,0
+601689,拓普集团,Component,Component,减震器 / 内饰功能件,2016-18主营构成(segments_2016_2018.csv),,0
+600303,曙光股份,Component,Vehicle,整车 / 车桥,2016-18主营构成(segments_2016_2018.csv),"主营整车(黄海客车/皮卡),原标中游零部件",0
+600698,湖南天雁,Component,Component,增压器 / 气门,2016-18主营构成(segments_2016_2018.csv),,0
+600469,风神股份,Component,Component,子午胎 / 轮胎,2016-18主营构成(segments_2016_2018.csv),,0
+600480,凌云股份,Component,Component,汽车金属及塑料零部件 / 塑料管道系统,2016-18主营构成(segments_2016_2018.csv),,0
+600501,航天晨光,Component,Component,柔性管件板块 / 环卫设备板块,2016-18主营构成(segments_2016_2018.csv),,0
+600609,金杯汽车,Component,Component,零部件及材料 / 零部件,2016-18主营构成(segments_2016_2018.csv),,0
+600660,福耀玻璃,Component,Component,汽车玻璃 / 浮法玻璃,2016-18主营构成(segments_2016_2018.csv),,0
+600686,金龙汽车,Component,Vehicle,汽车及车身件,2016-18主营构成(segments_2016_2018.csv),"客车整车制造,原标中游零部件",0
+600182,S佳通,Component,Component,轮胎,2016-18主营构成(segments_2016_2018.csv),,0
+600166,福田汽车,Component,Vehicle,轻卡 / 大中客,2016-18主营构成(segments_2016_2018.csv),"轻卡/大中客整车制造,原标中游零部件",0
+600699,均胜电子,Component,Component,汽车安全系统 / 智能汽车电子–汽车安全系统,2016-18主营构成(segments_2016_2018.csv),,0
+600178,东安动力,Component,Component,微型发动机 / 发动机,2016-18主营构成(segments_2016_2018.csv),,0
+600742,富维股份,Component,Component,汽车车轮 / 汽车保险杠,2016-18主营构成(segments_2016_2018.csv),,0
+600760,中航沈飞,Component,Component,航空产品 / 专用车及零部件,2016-18主营构成(segments_2016_2018.csv),,0
+600960,渤海汽车,Component,Component,活塞 / 轮毂,2016-18主营构成(segments_2016_2018.csv),,0
+601058,赛轮轮胎,Component,Component,轮胎产品 / 轮胎贸易,2016-18主营构成(segments_2016_2018.csv),,0
+600741,华域汽车,Component,Component,内外饰件 / 功能件,2016-18主营构成(segments_2016_2018.csv),,0
+002126,银轮股份,Component,Component,热交换器 / 车用空调,2016-18主营构成(segments_2016_2018.csv),,0
+002510,天汽模,Component,Component,模具 / 冲压件,2016-18主营构成(segments_2016_2018.csv),,0
+002555,三七互娱,Component,Component,手机游戏 / 网页游戏,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 手机游戏,1
+002590,万安科技,Component,Component,气压制动系统 / 液压制动系统,2016-18主营构成(segments_2016_2018.csv),,0
+002593,日上集团,Component,Component,钢结构制造 / 无内胎钢轮,2016-18主营构成(segments_2016_2018.csv),,0
+002602,世纪华通,Component,Component,自主运营游戏 / 销售产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 游戏,1
+002625,光启技术,Component,Component,汽车零部件产品 / 滑轨,2016-18主营构成(segments_2016_2018.csv),,0
+002662,峰璟股份,Component,Component,外饰件产品 / 内饰件产品,2016-18主营构成(segments_2016_2018.csv),,0
+002703,浙江世宝,Component,Component,转向系统及部件,2016-18主营构成(segments_2016_2018.csv),,0
+002708,光洋股份,Component,Component,轴承 / 同步器行星排产品,2016-18主营构成(segments_2016_2018.csv),,0
+002715,登云股份,Component,Component,维修市场气门 / 配套产品柴油机气门,2016-18主营构成(segments_2016_2018.csv),,0
+300100,双林股份,Component,Component,汽车配件销售 / 模具销售,2016-18主营构成(segments_2016_2018.csv),,0
+300176,鸿特科技,Component,Component,覆盖类 / 金融信息服务,2016-18主营构成(segments_2016_2018.csv),,0
+300258,精锻科技,Component,Component,锥齿轮 / 半轴齿轮,2016-18主营构成(segments_2016_2018.csv),,0
+300304,云意电气,Component,Component,调节器 / 整流器,2016-18主营构成(segments_2016_2018.csv),,0
+300375,鹏翎股份,Component,Component,汽车发动机附件系统软管及总成 / 汽车燃油系统软管及总成,2016-18主营构成(segments_2016_2018.csv),,0
+002536,飞龙股份,Component,Component,水泵 / 进、排气歧管,2016-18主营构成(segments_2016_2018.csv),,0
+002434,万里扬,Component,Component,轻卡变速器 / 乘用车变速器,2016-18主营构成(segments_2016_2018.csv),,0
+000581,威孚高科,Component,Component,汽车燃油喷射系统 / 汽车后处理系统,2016-18主营构成(segments_2016_2018.csv),,0
+002406,远东传动,Component,Component,整轴 / 配件,2016-18主营构成(segments_2016_2018.csv),,0
+000589,贵州轮胎,Component,Component,轮胎业务 / 轮胎销售业务,2016-18主营构成(segments_2016_2018.csv),,0
+000599,青岛双星,Component,Component,轮胎 / 材料,2016-18主营构成(segments_2016_2018.csv),,0
+000625,长安汽车,Vehicle,Vehicle,销售商品 / 外协加工,2016-18主营构成(segments_2016_2018.csv),,0
+000700,模塑科技,Component,Component,塑化汽车装饰件 / 专用装备定制,2016-18主营构成(segments_2016_2018.csv),,0
+000710,贝瑞基因,Component,Component,医学产品及服务 / 其中:检测服务,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 基因检测,1
+000757,浩物股份,Component,Component,机械配件 / 管理服务,2016-18主营构成(segments_2016_2018.csv),,0
+002031,巨轮智能,Component,Component,轮胎模具 / 液压式硫化机,2016-18主营构成(segments_2016_2018.csv),,0
+002048,宁波华翔,Component,Component,内饰件 / 外饰件,2016-18主营构成(segments_2016_2018.csv),,0
+002265,建设工业,Component,Component,汽车连杆类,2016-18主营构成(segments_2016_2018.csv),,0
+002283,天润工业,Component,Component,发动机及船级曲轴 / 连杆,2016-18主营构成(segments_2016_2018.csv),,0
+002284,亚太股份,Component,Component,盘式制动器 / 鼓式制动器,2016-18主营构成(segments_2016_2018.csv),,0
+002355,兴民智通,Component,Component,钢制车轮 / 车载无线及集成产品,2016-18主营构成(segments_2016_2018.csv),,0
+002363,隆基机械,Component,Component,制动盘 / 载重车制动毂,2016-18主营构成(segments_2016_2018.csv),,0
+002725,跃岭股份,Component,Component,汽轮涂装轮 / 低压轮,2016-18主营构成(segments_2016_2018.csv),,0
+002738,中矿资源,Material,Material,,"无分部数据,沿用原分类",,0
+600251,新疆冠农,Material,Material,皮棉 / 番茄产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 棉花/番茄,1
+601899,紫金矿业,Material,Material,,"无分部数据,沿用原分类",,0
+603399,永杉锂业,Material,Material,钼炉料 / 电视剧,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 钼炉料/影视,1
+603799,华友钴业,Material,Material,钴产品 / 铜产品,2016-18主营构成(segments_2016_2018.csv),,0
+688148,芳源股份,Material,Material,NCA三元前驱体 / 球形氢氧化镍,2016-18主营构成(segments_2016_2018.csv),,0
+000546,金圆股份,Material,Material,,"无分部数据,沿用原分类",,0
+000792,盐湖股份,Material,Material,氯化钾 / 盐湖资源综合利用化工产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 钾肥(2016-18),1
+000816,智慧农业,Material,Component,柴油机 / 汽油机,2016-18主营构成(segments_2016_2018.csv),"柴油机/汽油机,原标材料",0
+002346,柘中股份,Material,Material,成套开关设备 / 备品备件等,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 开关设备,1
+002539,云图控股,Material,Material,,"无分部数据,沿用原分类",,0
+600141,兴发集团,Material,Material,贸易 / 草甘膦及副产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 贸易/草甘膦,1
+301238,瑞泰新材,Material,Material,锂离子电池电解液 / 硅烷偶联剂,2016-18主营构成(segments_2016_2018.csv),,0
+688181,八亿时空,Material,Material,混合液晶 / 其中:TFT混合液晶,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 液晶,1
+600426,华鲁恒升,Material,Material,肥料 / 醋酸及衍生品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 肥料/醋酸,1
+600596,新安股份,Material,Material,有机硅制品 / 农化产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 有机硅/农化,1
+600955,维远股份,Material,Material,聚碳酸酯产业链 / 其中:苯酚,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 聚碳酸酯,1
+600968,海油发展,Material,Material,能源物流服务 / 能源技术服务,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 能源物流,1
+603010,万盛股份,Material,Material,阻燃剂 / 燃剂阻,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 阻燃剂,1
+603067,振华股份,Material,Material,铬的氧化物 / 铬酸酐,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 铬盐,1
+603978,深圳新星,Material,Material,铝晶粒细化剂 / 氟铝酸钾,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 铝晶粒细化剂,1
+300721,怡达股份,Material,Material,醇醚系列产品 / 醇醚酯系列产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 醇醚,1
+002326,永太科技,Material,Material,贸易 / 医药类,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 贸易/医药,1
+300214,日科化学,Material,Material,ACR / ACM,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: ACR助剂,1
+300405,科隆股份,Material,Material,聚醚单体 / 聚羧酸系减水剂,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 聚醚/减水剂,1
+300619,金银河,Material,Battery,锂电池设备 / 硅橡胶产品,2016-18主营构成(segments_2016_2018.csv),锂电设备,0
+301092,争光股份,Material,Material,工业水处理 / 食品及饮用水,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 水处理,1
+300587,天铁科技,Material,Material,轨道工程橡胶制品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 轨道橡胶,1
+300409,道氏技术,Material,Material,三元前驱体 / 陶瓷墨水,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 陶瓷墨水/前驱体(混合),1
+300390,天华新能,Material,Material,防静电超净技术产品 / 医疗器械产品,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 防静电/医疗,1
+300172,中电环保,Material,Material,废污水处理及中水回用 / 污泥耦合处理,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 污水处理,1
+002895,川恒股份,Material,Material,,"无分部数据,沿用原分类",,0
+002756,永兴材料,Material,Material,棒材 / 线材,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 特钢,1
+002519,银河电子,Charging,Charging,数字电视智能终端 / 智能机电产品,2016-18主营构成(segments_2016_2018.csv),,0
+002364,中恒电气,Charging,Charging,通信电源系统 / 软件开发、销售及服务,2016-18主营构成(segments_2016_2018.csv),,0
+002518,科士达,Charging,Charging,在线式UPS / 光伏逆变器,2016-18主营构成(segments_2016_2018.csv),,0
+002062,宏润建设,Charging,Charging,,"无分部数据,沿用原分类",; 与新能源链关联不明显: 建筑施工,1
+002533,金杯电工,Charging,Charging,电气装备用电线 / 特种电线电缆,2016-18主营构成(segments_2016_2018.csv),,0
+002660,茂硕电源,Charging,Charging,SPS开关电源 / LED驱动电源,2016-18主营构成(segments_2016_2018.csv),,0
+002706,良信股份,Charging,Charging,终端电器 / 配电电器,2016-18主营构成(segments_2016_2018.csv),,0
+002357,富临运业,Charging,Charging,,"无分部数据,沿用原分类",; 与新能源链关联不明显: 道路客运,1
+002358,森源电气,Charging,Charging,,"无分部数据,沿用原分类",,0
+002335,科华数据,Charging,Charging,云基础产品及服务 / 配套产品,2016-18主营构成(segments_2016_2018.csv),,0
+002298,中电鑫龙,Charging,Charging,智慧城市 / 反恐与公共安全,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 智慧城市/安防,1
+002276,万马股份,Charging,Charging,电力产品 / 高分子材料,2016-18主营构成(segments_2016_2018.csv),,0
+002212,天融信,Charging,Charging,,"无分部数据,沿用原分类",; 与新能源链关联不明显: 网络安全,1
+300040,九洲集团,Charging,Charging,新能源工程业务 / 电气控制及自动化产品,2016-18主营构成(segments_2016_2018.csv),,0
+002123,梦网科技,Charging,Charging,移动信息即时通讯服务收入 / 电能质量与电力安全,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 短信通信,1
+002076,星光股份,Charging,Charging,,"无分部数据,沿用原分类",,0
+300001,特锐德,Charging,Charging,户内开关柜 / 光伏太阳能项目,2016-18主营构成(segments_2016_2018.csv),,0
+300376,易事特,Charging,Charging,,"无分部数据,沿用原分类",,0
+300062,中能电气,Charging,Charging,,"无分部数据,沿用原分类",,0
+300111,向日葵,Charging,Charging,电池片及组件 / 发电收入,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 光伏电池片,1
+600268,国电南自,Charging,Charging,,"无分部数据,沿用原分类",,0
+600406,国电南瑞,Charging,Charging,电网自动化及工业控制 / 继电保护及柔性输电,2016-18主营构成(segments_2016_2018.csv),,0
+600525,长园集团,Charging,Charging,智能电网设备 / 智能工厂装备,2016-18主营构成(segments_2016_2018.csv),,0
+000400,许继电气,Charging,Charging,,"无分部数据,沿用原分类",,0
+000601,韶能股份,Charging,Charging,,"无分部数据,沿用原分类",; 与新能源链关联不明显: 水电/食品,1
+000682,东方电子,Charging,Charging,电力自动化系统 / 电费计量系统,2016-18主营构成(segments_2016_2018.csv),,0
+000887,中鼎股份,Charging,Component,橡胶制品 / 汽车零部件(密封系统),2016-18主营构成(segments_2016_2018.csv),"汽车密封件为主,原标充电设施",0
+300510,金冠股份,Charging,Charging,,"无分部数据,沿用原分类",,0
+300499,高澜股份,Charging,Charging,直流水冷产品 / 新能源发电水冷产品,2016-18主营构成(segments_2016_2018.csv),,0
+300491,通合科技,Charging,Charging,,"无分部数据,沿用原分类",,0
+300420,五洋自控,Charging,Charging,,"无分部数据,沿用原分类",,0
+300274,阳光电源,Charging,Charging,电站系统集成 / 光伏逆变器等电力转换设备,2016-18主营构成(segments_2016_2018.csv),,0
+300222,科大智能,Charging,Charging,智能制造及机器人应用产品 / 配用电及轨交电气自动化,2016-18主营构成(segments_2016_2018.csv),,0
+300209,行云科技,Charging,Charging,软件工程 / 硬件终端及配件,2016-18主营构成(segments_2016_2018.csv),; 与新能源链关联不明显: 软件,1
+300141,和顺电气,Charging,Charging,安装施工 / 电力成套设备,2016-18主营构成(segments_2016_2018.csv),,0
+002028,思源电气,Charging,Charging,,"无分部数据,沿用原分类",,0
